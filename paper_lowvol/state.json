@@ -1,12 +1,12 @@
 {
  "schema_version": 1,
  "name": "저변동성 업종 (업종 ETF 3개)",
- "updated_at": "2026-12-10T10:48:25+00:00",
+ "updated_at": "2026-12-11T11:47:10+00:00",
  "base_date": "2026-10-09",
  "base_equity": 100000.0,
- "last_date": "2026-12-09",
- "equity": 105815.82,
- "return": 0.058158,
+ "last_date": "2026-12-10",
+ "equity": 103606.79,
+ "return": 0.036068,
  "max_drawdown": -0.044953,
  "cost_bps": 25.0,
  "mix_share": 0.3,
@@ -16,19 +16,19 @@
    "ticker": "XLF",
    "name": "금융",
    "weight": 0.3333,
-   "vol": 0.1525
+   "vol": 0.1572
   },
   {
    "ticker": "XLP",
    "name": "필수소비재",
    "weight": 0.3333,
-   "vol": 0.1733
+   "vol": 0.1749
   },
   {
    "ticker": "XLU",
    "name": "유틸리티",
    "weight": 0.3333,
-   "vol": 0.1475
+   "vol": 0.15
   }
  ]
 }
