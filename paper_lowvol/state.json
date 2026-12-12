@@ -1,13 +1,13 @@
 {
  "schema_version": 1,
  "name": "저변동성 업종 (업종 ETF 3개)",
- "updated_at": "2026-12-11T11:47:10+00:00",
+ "updated_at": "2026-12-12T11:58:39+00:00",
  "base_date": "2026-10-09",
  "base_equity": 100000.0,
- "last_date": "2026-12-10",
- "equity": 103606.79,
- "return": 0.036068,
- "max_drawdown": -0.044953,
+ "last_date": "2026-12-11",
+ "equity": 102280.83,
+ "return": 0.022808,
+ "max_drawdown": -0.053307,
  "cost_bps": 25.0,
  "mix_share": 0.3,
  "note": "가상 계좌입니다(주문 없음). 카나리아에 30% 섞는 후보라서 Mintory가 70:30 선도 함께 그립니다.",
@@ -16,19 +16,19 @@
    "ticker": "XLF",
    "name": "금융",
    "weight": 0.3333,
-   "vol": 0.1572
+   "vol": 0.1563
   },
   {
    "ticker": "XLP",
    "name": "필수소비재",
    "weight": 0.3333,
-   "vol": 0.1749
+   "vol": 0.175
   },
   {
    "ticker": "XLU",
    "name": "유틸리티",
    "weight": 0.3333,
-   "vol": 0.15
+   "vol": 0.1533
   }
  ]
 }
