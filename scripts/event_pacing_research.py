@@ -165,7 +165,7 @@ def irr(flows: list[float]) -> float:
     return (1 + mid) ** 12 - 1
 
 
-def simulate(asset_r: pd.Series, cash_r: pd.Series, mult: pd.Series, start, years=10, paced=True):
+def simulate(asset_r: pd.Series, cash_r: pd.Series, mult: pd.Series, start, years=10, paced=True, keep=0.0):
     """Month by month: deposit 1, invest m (or 1), rest waits in cash_r."""
     r = asset_r.loc[start:]
     ends = r.groupby(r.index.to_period("M")).tail(1).index[: years * 12 + 1]
@@ -184,6 +184,8 @@ def simulate(asset_r: pd.Series, cash_r: pd.Series, mult: pd.Series, start, year
             break
         res += 1.0
         want = float(mult.loc[d]) if paced else 1.0
+        if paced and want == 1.0:
+            want = 1.0 - keep  # build a standing reserve on normal months
         put = min(want, res)
         inv += put
         res -= put
@@ -218,6 +220,23 @@ def pacing_section(c, spy_r, base_r) -> list[str]:
         out.append(f"| {name} | {len(rows)} | {win:.0%} | {ex.pct(np.mean([a['IRR'] for _, a, _ in rows]))} / "
                    f"{ex.pct(np.mean([b['IRR'] for _, _, b in rows]))} | {np.mean([a['배수'] for _, a, _ in rows]):.2f} / "
                    f"{np.mean([b['배수'] for _, _, b in rows]):.2f} | {ex.pct(np.mean([a['대기 비중'] for _, a, _ in rows]))} |")
+    out += ["", "### 대기 자금을 미리 모아 두면 (추가 시험)\n",
+            "위 규칙은 '과열' 달(3%)에만 대기 자금이 생겨서, 하락장에 더 살 돈이 거의 없었어요. "
+            "그래서 평소 달에도 입금의 일부를 대기 자금으로 남기는 버전을 따로 봤어요. 결과를 본 뒤 추가한 시험이에요.\n",
+            "| 투자 대상 | 평소 남기는 비율 | 이긴 비율 | 평균 IRR (조절 / 일정) | 평균 최종 배수 (조절 / 일정) | 평균 대기 비중 |",
+            "|---|---|---|---|---|---|"]
+    for name, r in (("SPY", spy_r), ("카나리아 70 + 저변동성 30", base_r)):
+        for keep in (0.1, 0.2, 0.3):
+            rows = []
+            for y in range(2006, 2017):
+                a = simulate(r, cash_r, mult, f"{y}-01-01", paced=True, keep=keep)
+                b = simulate(r, cash_r, mult, f"{y}-01-01", paced=False)
+                if a and b:
+                    rows.append((a, b))
+            out.append(f"| {name} | {keep:.0%} | {np.mean([a['배수'] > b['배수'] for a, b in rows]):.0%} | "
+                       f"{ex.pct(np.mean([a['IRR'] for a, _ in rows]))} / {ex.pct(np.mean([b['IRR'] for _, b in rows]))} | "
+                       f"{np.mean([a['배수'] for a, _ in rows]):.2f} / {np.mean([b['배수'] for _, b in rows]):.2f} | "
+                       f"{ex.pct(np.mean([a['대기 비중'] for a, _ in rows]))} |")
     share = mult.loc["2006":].groupby(mult.loc["2006":]).size() / len(mult.loc["2006":])
     out += detail
     out += ["", "규칙별 시간 비중(2006~, 매일 기준): " + ", ".join(f"{k:g}배 {v:.0%}" for k, v in share.items()) + "\n"]
