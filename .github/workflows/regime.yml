@@ -1,0 +1,27 @@
+# 시장 분위기별 액티브 전략 연구: 연구 브랜치에 올리면 자동 실행, 또는 Actions 탭에서 수동 실행.
+name: regime
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/regime-1797270627"]
+    paths: ["scripts/regime_research.py", ".github/workflows/regime.yml"]
+jobs:
+  regime:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python scripts/regime_research.py
+      - run: cat reports/regime.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Save the report to this branch
+        if: github.ref != 'refs/heads/main'
+        run: |
+          mkdir -p results && cp reports/regime.md reports/regime_returns.csv results/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add results && git commit -m "Regime report from run ${{ github.run_id }}" && git push
