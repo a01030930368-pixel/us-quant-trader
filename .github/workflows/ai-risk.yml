@@ -1,0 +1,44 @@
+# AI 뉴스 위험 점수를 매일 밤 매기고 가상 장부를 갱신합니다. 주문은 내지 않습니다.
+# 구글 Gemini 무료 등급을 쓰며, 키는 저장소 Secrets의 GEMINI_API_KEY 입니다.
+# 점수와 장부는 paper-airisk 브랜치의 ai_risk/ 폴더에 쌓입니다.
+name: ai-risk
+on:
+  schedule:
+    - cron: "0 13 * * 1-5"   # 한국시간 밤 10시 = 미국 장 시작 전 (동부 08:00/09:00)
+  workflow_dispatch:
+concurrency:
+  group: ai-risk
+  cancel-in-progress: false
+jobs:
+  score:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: 장부 브랜치 열기
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          if git fetch --depth 1 origin paper-airisk:paper-airisk; then
+            git worktree add ledger_repo paper-airisk
+          else
+            git worktree add --detach ledger_repo
+            cd ledger_repo && git checkout --orphan paper-airisk && git rm -rfq . && git clean -fdq
+          fi
+      - name: 위험 점수 받고 장부 갱신
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python scripts/ai_risk_paper.py --ledger ledger_repo/ai_risk
+      - name: 장부 저장
+        working-directory: ledger_repo
+        run: |
+          git add ai_risk
+          git diff --cached --quiet && exit 0
+          git commit -qm "AI 위험 점수 $(date -u +%Y-%m-%d)"
+          git push origin paper-airisk
