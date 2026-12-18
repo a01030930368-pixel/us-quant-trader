@@ -1,10 +1,10 @@
 {
  "schema_version": 1,
  "name": "4종 혼합 (S&P 1500, 25%씩)",
- "updated_at": "2026-12-17T02:40:12+00:00",
+ "updated_at": "2026-12-18T01:38:43+00:00",
  "base_date": "2026-10-09",
  "base_equity": 100000.0,
- "last_date": "2026-12-16",
+ "last_date": "2026-12-17",
  "equity": 92649.77,
  "return": -0.073502,
  "max_drawdown": -0.101456,
@@ -21,142 +21,142 @@
     {
      "ticker": "ELV",
      "entry_date": "2025-02-03",
-     "entry_price": 381.2197,
-     "last_price": 357.59,
-     "return": -0.062
+     "entry_price": 381.2198,
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "LZ",
      "entry_date": "2025-02-03",
      "entry_price": 8.78,
-     "last_price": 3.86,
-     "return": -0.5604
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "UNH",
      "entry_date": "2025-02-03",
      "entry_price": 515.3947,
-     "last_price": 338.88,
-     "return": -0.3425
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "CHWY",
      "entry_date": "2025-02-03",
      "entry_price": 37.9,
-     "last_price": 25.53,
-     "return": -0.3264
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "DPZ",
      "entry_date": "2025-02-03",
      "entry_price": 428.3523,
-     "last_price": 362.06,
-     "return": -0.1548
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "BJRI",
      "entry_date": "2025-02-03",
      "entry_price": 35.74,
-     "last_price": 62.37,
-     "return": 0.7451
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "VRSN",
      "entry_date": "2025-02-03",
      "entry_price": 208.1931,
-     "last_price": 327.73,
-     "return": 0.5742
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "RNG",
      "entry_date": "2025-02-03",
      "entry_price": 33.4737,
-     "last_price": 68.39,
-     "return": 1.0431
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "LULU",
      "entry_date": "2025-02-03",
      "entry_price": 404.5,
-     "last_price": 90.5,
-     "return": -0.7763
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "YETI",
      "entry_date": "2025-02-03",
      "entry_price": 35.82,
-     "last_price": 33.31,
-     "return": -0.0701
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "INSP",
      "entry_date": "2025-03-03",
      "entry_price": 185.6,
-     "last_price": 54.58,
-     "return": -0.7059
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "SFM",
      "entry_date": "2025-03-03",
      "entry_price": 148.47,
-     "last_price": 46.59,
-     "return": -0.6862
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "PEGA",
      "entry_date": "2025-06-02",
      "entry_price": 48.4117,
-     "last_price": 27.69,
-     "return": -0.428
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "MANH",
      "entry_date": "2025-07-01",
      "entry_price": 196.29,
-     "last_price": 233.81,
-     "return": 0.1911
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "TPR",
      "entry_date": "2025-09-02",
      "entry_price": 98.1671,
-     "last_price": 119.02,
-     "return": 0.2124
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "CARG",
      "entry_date": "2026-09-01",
      "entry_price": 35.2,
-     "last_price": 31.86,
-     "return": -0.0949
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "SUPN",
      "entry_date": "2026-10-01",
      "entry_price": 27.8164,
-     "last_price": 30.09,
-     "return": 0.0817
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "DECK",
      "entry_date": "2026-11-02",
      "entry_price": 82.03,
-     "last_price": 73.81,
-     "return": -0.1002
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "SNDK",
      "entry_date": "2026-12-01",
      "entry_price": 89.565,
-     "last_price": 92.01,
-     "return": 0.0273
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "HUBS",
      "entry_date": "2026-12-01",
      "entry_price": 196.53,
-     "last_price": 162.61,
-     "return": -0.1726
+     "last_price": NaN,
+     "return": NaN
     }
    ]
   },
@@ -169,71 +169,71 @@
      "ticker": "ACN",
      "entry_date": "2026-10-20",
      "entry_price": 238.0,
-     "last_price": 220.9,
-     "return": -0.0718
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "IRDM",
      "entry_date": "2026-10-22",
      "entry_price": 43.4684,
-     "last_price": 48.46,
-     "return": 0.1148
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "EFX",
      "entry_date": "2026-10-22",
      "entry_price": 178.0724,
-     "last_price": 167.43,
-     "return": -0.0598
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "URI",
      "entry_date": "2026-10-23",
      "entry_price": 1090.9617,
-     "last_price": 1035.36,
-     "return": -0.051
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "WAB",
      "entry_date": "2026-10-23",
      "entry_price": 273.9386,
-     "last_price": 277.84,
-     "return": 0.0142
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "ADP",
      "entry_date": "2026-11-03",
      "entry_price": 293.2284,
-     "last_price": 304.89,
-     "return": 0.0398
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "APP",
      "entry_date": "2026-11-06",
      "entry_price": 355.95,
-     "last_price": 448.21,
-     "return": 0.2592
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "CXW",
      "entry_date": "2026-11-09",
      "entry_price": 29.04,
-     "last_price": 30.93,
-     "return": 0.0651
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "NTAP",
      "entry_date": "2026-12-03",
      "entry_price": 168.99,
-     "last_price": 177.62,
-     "return": 0.0511
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "MDT",
      "entry_date": "2026-12-04",
      "entry_price": 94.48,
-     "last_price": 94.45,
-     "return": -0.0003
+     "last_price": NaN,
+     "return": NaN
     }
    ]
   },
@@ -246,71 +246,71 @@
      "ticker": "AAT",
      "entry_date": "2026-07-01",
      "entry_price": 23.7107,
-     "last_price": 19.05,
-     "return": -0.1966
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "AMR",
      "entry_date": "2026-09-01",
      "entry_price": 235.72,
-     "last_price": 131.52,
-     "return": -0.442
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "GME",
      "entry_date": "2026-10-01",
      "entry_price": 24.41,
-     "last_price": 20.85,
-     "return": -0.1458
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "UBER",
      "entry_date": "2026-10-01",
      "entry_price": 68.54,
-     "last_price": 58.3,
-     "return": -0.1494
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "FOX",
      "entry_date": "2026-10-01",
      "entry_price": 56.36,
-     "last_price": 61.59,
-     "return": 0.0928
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "AON",
      "entry_date": "2026-10-01",
      "entry_price": 276.7727,
-     "last_price": 313.34,
-     "return": 0.1321
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "DKS",
      "entry_date": "2026-11-02",
      "entry_price": 142.6954,
-     "last_price": 128.23,
-     "return": -0.1014
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "ADC",
      "entry_date": "2026-12-01",
      "entry_price": 71.91,
-     "last_price": 71.85,
-     "return": -0.0008
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "COO",
      "entry_date": "2026-12-01",
      "entry_price": 60.45,
-     "last_price": 58.86,
-     "return": -0.0263
+     "last_price": NaN,
+     "return": NaN
     },
     {
      "ticker": "CELH",
      "entry_date": "2026-12-01",
      "entry_price": 32.96,
-     "last_price": 34.13,
-     "return": 0.0355
+     "last_price": NaN,
+     "return": NaN
     }
    ]
   },
@@ -323,8 +323,8 @@
      "ticker": "XNCR",
      "entry_date": "2026-11-09",
      "entry_price": 36.38,
-     "last_price": 38.54,
-     "return": 0.0594
+     "last_price": NaN,
+     "return": NaN
     }
    ]
   }
