@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "name": "저변동성 업종 (업종 ETF 3개)",
- "updated_at": "2026-12-25T02:46:13+00:00",
+ "updated_at": "2026-12-26T02:38:14+00:00",
  "base_date": "2026-10-09",
  "base_equity": 100000.0,
  "last_date": "2026-12-24",
