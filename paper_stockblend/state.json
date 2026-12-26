@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "name": "4종 혼합 (S&P 1500, 25%씩)",
- "updated_at": "2026-12-25T02:42:48+00:00",
+ "updated_at": "2026-12-26T02:31:10+00:00",
  "base_date": "2026-10-09",
  "base_equity": 100000.0,
  "last_date": "2026-12-24",
@@ -35,7 +35,7 @@
     {
      "ticker": "UNH",
      "entry_date": "2025-02-03",
-     "entry_price": 515.3947,
+     "entry_price": 515.3946,
      "last_price": 350.35,
      "return": -0.3202
     },
